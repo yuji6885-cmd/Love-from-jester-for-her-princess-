@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dear Princess 💖</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#fff0f6,#f3e8ff,#ffe4ef);color:#444;overflow-x:hidden}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:30px;text-align:center}
+h1,h2{color:#e75480}
+.card{background:#fff;max-width:800px;padding:25px;border-radius:25px;box-shadow:0 10px 30px rgba(0,0,0,.1);margin:15px}
+.btn{background:#ff6eb4;color:#fff;padding:14px 28px;border:none;border-radius:999px;cursor:pointer}
+.heart{position:fixed;animation:float 8s linear infinite;font-size:22px;opacity:.7}
+@keyframes float{from{transform:translateY(100vh)}to{transform:translateY(-120px)}}
+.quiz button{display:block;margin:10px auto;padding:12px 20px;border:none;border-radius:12px;cursor:pointer}
+.hidden{display:none}
+</style>
+</head>
+<body>
+
+<section>
+<div class="card">
+<h1>👑 My Dear Princess 👑</h1>
+<p>Made with love by Sushant (Sukuna) 💖</p>
+<button class="btn" onclick="document.getElementById('p2').scrollIntoView({behavior:'smooth'})">Open Your Gift 🎀</button>
+</div>
+</section>
+
+<section id="p2">
+<div class="card">
+<h2>🌸 A Note For You</h2>
+<p>You are one of the most beautiful parts of my life. Your smile, your laugh, your kindness and your presence make ordinary days feel special.</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>💖 10 Things I Love About You</h2>
+<p>🌷 Your smile<br>🌷 Your heart<br>🌷 Your laugh<br>🌷 Your kindness<br>🌷 Your strength<br>🌷 Your patience<br>🌷 Your style<br>🌷 Your uniqueness<br>🌷 Your dreams<br>🌷 Simply being you</p>
+</div>
+</section>
+
+<section>
+<div class="card quiz">
+<h2>🎀 Princess Quiz</h2>
+<p>How amazing is my princess?</p>
+<button onclick="showAnswer()">Pretty good 🙂</button>
+<button onclick="showAnswer()">Wonderful 🌸</button>
+<button onclick="showAnswer()">OFF THE CHARTS 👑💖</button>
+<p id="ans" class="hidden"><b>Correct!</b> She's OFF THE CHARTS! 🌟</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>🌙 A Promise</h2>
+<p>No matter how busy life gets, I will always appreciate you, support you, and remind you how special you are.</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>💌 Final Letter</h2>
+<p>
+My Dear Princess,<br><br>
+This website isn't about perfect words or perfect design.
+It's simply a small reminder that you are loved, appreciated and cherished.
+Thank you for your smile, your care, your patience and every little moment you share.
+You make my world brighter in ways you probably don't even realize.
+<br><br>
+No matter what happens, you'll always have a special place in my heart.
+<br><br>
+Forever cheering for you,<br>
+❤️ Sushant (Sukuna)
+</p>
+</div>
+</section>
+
+<script>
+function showAnswer(){
+document.getElementById('ans').classList.remove('hidden');
+}
+for(let i=0;i<40;i++){
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML=['💖','🌸','✨'][Math.floor(Math.random()*3)];
+h.style.left=Math.random()*100+'vw';
+h.style.animationDuration=(5+Math.random()*8)+'s';
+document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
